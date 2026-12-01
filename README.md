@@ -2,39 +2,37 @@
   <img src="assets/banner.svg" alt="Awesome Zero-Downtime Database Migration: Live Data Replication, Change Data Capture (CDC), and Online Schema Migration" width="100%" />
 </p>
 
-# Awesome Zero-Downtime Database Migration: Live Replication, CDC & Online Schema Tools
+# ⚡ Awesome Zero-Downtime Database Migration: Live Replication, CDC & Online Schema Tools
 
-**Curated Guide to SaaS Platforms & Open-Source GitHub Projects for Zero-Downtime Database Migration, Change Data Capture (CDC), and Online Schema Evolution**
+**🚀 Curated Guide to SaaS Platforms & Open-Source GitHub Projects for Zero-Downtime Database Migration, Change Data Capture (CDC), and Online Schema Evolution**
 
-*Last updated: December 2026*
+*🗓️ Last updated: December 2026*
 
-This curated repository tracks the leading **managed SaaS platforms** and **open-source projects** for **zero-downtime database migration**, **real-time database replication**, and **lock-free online schema changes**. Whether you are migrating **PostgreSQL**, **MySQL**, **MongoDB**, **Oracle**, or **SQL Server** across clouds, upgrading major database versions, or streaming transactional updates into **Apache Iceberg**, **Snowflake**, or **BigQuery**, these tools combine consistent initial snapshots with continuous **Change Data Capture (CDC)** (WAL logical decoding, MySQL binlogs, oplogs) so applications stay online until a sub-second cutover window.
+This curated repository tracks the leading **☁️ managed SaaS platforms** and **🔓 open-source projects** for **zero-downtime database migration**, **real-time database replication**, and **lock-free online schema changes**. Whether you are migrating **🐘 PostgreSQL**, **🐬 MySQL**, **🍃 MongoDB**, **Oracle**, or **SQL Server** across clouds, upgrading major database versions, or streaming transactional updates into **Apache Iceberg**, **Snowflake**, or **BigQuery**, these tools combine consistent initial snapshots with continuous **🔄 Change Data Capture (CDC)** (WAL logical decoding, MySQL binlogs, oplogs) so applications stay online until a sub-second cutover window.
 
-**Who this guide is for:** Data engineers, Site Reliability Engineers (SREs), DBAs, and platform teams comparing **AWS DMS**, **Google Database Migration Service**, **Azure DMS**, **Databricks Lakeflow Connect (Arcion)**, **MongoDB Atlas Live Migration**, **Qlik Replicate**, **Fivetran**, **Striim**, **Airbyte**, and **Estuary Flow** against self-hosted open-source alternatives like **Debezium**, **Vitess**, **gh-ost**, **pgroll**, **PeerDB**, **OLake**, **Alibaba Canal**, and **Supabase ETL**.
+**🎯 Who this guide is for:** Data engineers, Site Reliability Engineers (SREs), DBAs, and platform teams comparing **AWS DMS**, **Google Database Migration Service**, **Azure DMS**, **Databricks Lakeflow Connect (Arcion)**, **MongoDB Atlas Live Migration**, **Qlik Replicate**, **Fivetran**, **Striim**, **Airbyte**, and **Estuary Flow** against self-hosted open-source alternatives like **Debezium**, **Vitess**, **gh-ost**, **pgroll**, **PeerDB**, **OLake**, **Alibaba Canal**, and **Supabase ETL**.
 
-Contributions welcome! Open a pull request to add or update entries with factual pricing, free-tier limits, and official documentation links.
+🤝 Contributions welcome! Open a pull request to add or update entries with factual pricing, free-tier limits, and official documentation links.
 
-## Table of Contents
+## 📑 Table of Contents
 
-- [Sector Overview & Market Dynamics](#sector-overview--market-dynamics)
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-- [Open-Source GitHub Projects](#open-source-github-projects)
-- [Architecture Selection Guide by Database & Use Case](#architecture-selection-guide-by-database--use-case)
-- [Frequently Asked Questions (FAQ)](#frequently-asked-questions-faq)
-- [How to Contribute](#how-to-contribute)
-- [Disclaimer](#disclaimer)
+- [🌐 Sector Overview & Market Dynamics](#sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#saashosted-platforms)
+- [🔓 Open-Source GitHub Projects](#open-source-github-projects)
+- [🧭 Architecture Selection Guide by Database & Use Case](#architecture-selection-guide-by-database--use-case)
+- [❓ Frequently Asked Questions (FAQ)](#frequently-asked-questions-faq)
+- [🤝 How to Contribute](#how-to-contribute)
+- [⚠️ Disclaimer](#disclaimer)
 
+<a id="sector-overview--market-dynamics"></a>
+## 🌐 Sector Overview & Market Dynamics
 
+📈 The global data and database migration market (spanning live replication and change data capture) is estimated at **$10.6B–$19.0B in 2025** and projected to reach **$12.8B–$24.0B in 2026** (growing at ~12%–17% CAGR), driven by cloud modernization, real-time analytics, and AI readiness. Structurally, the sector is **moderately concentrated at the hyperscaler layer but fragmented across independent specialists**—cloud giants (AWS, Google Cloud, Microsoft) capture the bulk of native cloud-onboarding migrations, while multi-cloud and heterogeneous CDC workloads remain highly competitive among independent SaaS vendors and open-source ecosystems rather than winner-take-all.
 
-## Sector Overview & Market Dynamics
+<a id="saashosted-platforms"></a>
+## ☁️ SaaS/Hosted Platforms
 
-The global data and database migration market (spanning live replication and change data capture) is estimated at **$10.6B–$19.0B in 2025** and projected to reach **$12.8B–$24.0B in 2026** (growing at ~12%–17% CAGR), driven by cloud modernization, real-time analytics, and AI readiness. Structurally, the sector is **moderately concentrated at the hyperscaler layer but fragmented across independent specialists**—cloud giants (AWS, Google Cloud, Microsoft) capture the bulk of native cloud-onboarding migrations, while multi-cloud and heterogeneous CDC workloads remain highly competitive among independent SaaS vendors and open-source ecosystems rather than winner-take-all.
-
-
-
-## SaaS/Hosted Platforms
-
-| Platform | Company Size (Revenue / Valuation) | Overview & Capabilities | Starting Paid Price | Free Tier / Trial Limit |
+| 🛠️ Platform | 🏢 Company Size (Revenue / Valuation) | ⚙️ Overview & Capabilities | 💰 Starting Paid Price | 🎁 Free Tier / Trial Limit |
 | :--- | :--- | :--- | :--- | :--- |
 | **[AWS Database Migration Service (DMS)](https://aws.amazon.com/dms/)** | **~$717B** FY25 revenue (~$2.7T market cap) | Managed homogeneous & heterogeneous migration across MySQL, MariaDB, PostgreSQL, Oracle, and SQL Server; supports Full Load, Full Load + CDC, or CDC-only modes. | **$0.0186/hr** (~**$13.58/mo**) Single-AZ `dms.t3.micro` (US East) or **$0.0819/DCU-hr** DMS Serverless (+ **$0.115/GB-mo** extra SSD >50 GB) | **750 hrs/mo** Single-AZ `dms.t3.micro` + **50 GB** SSD for **12 months** (pre-July 2025 accounts) or **$100** promotional credits |
 | **[Google Database Migration Service](https://cloud.google.com/database-migration)** | **~$402.8B** FY25 revenue (~$3.5T market cap) | Managed serverless migration to Cloud SQL and AlloyDB with initial snapshots and continuous replication for homogeneous & heterogeneous engines. | **$0** for homogeneous migrations; heterogeneous starts at **$0.40/GiB** backfill + **$2.00/GiB** CDC (0–2,500 GiB/mo) | **Unlimited free forever** for homogeneous MySQL/PostgreSQL migrations; first **500 GiB/mo** heterogeneous backfill free forever |
@@ -49,9 +47,10 @@ The global data and database migration market (spanning live replication and cha
 
 
 
-## Open-Source GitHub Projects
+<a id="open-source-github-projects"></a>
+## 🔓 Open-Source GitHub Projects
 
-*Sorted descending by GitHub stars (click any star badge to view the repository's stargazers).*
+*⭐ Sorted descending by GitHub stars (click any star badge to view the repository's stargazers).*
 
 - **[Apache Kafka](https://github.com/apache/kafka)** [![GitHub stars](https://img.shields.io/github/stars/apache/kafka?style=social&color=white)](https://github.com/apache/kafka/stargazers)  
   Distributed event streaming platform and **Kafka Connect** runtime that hosts Debezium and custom CDC connectors, providing fault-tolerant offset management and scalable change-stream pipelines.
@@ -116,63 +115,67 @@ The global data and database migration market (spanning live replication and cha
 - **[TiFlow (DM & TiCDC)](https://github.com/pingcap/tiflow)** [![GitHub stars](https://img.shields.io/github/stars/pingcap/tiflow?style=social&color=white)](https://github.com/pingcap/tiflow/stargazers)  
   Distributed data migration (DM) and change data capture (TiCDC) platform for replicating MySQL/MariaDB shards and TiDB clusters with low-latency binlog streaming.
 
-### Native Tooling & Custom Architecture Blueprints
+### 🛠️ Native Tooling & Custom Architecture Blueprints
 
-- **`pg_dump` / `pg_restore` + Logical Replication** — Native PostgreSQL tooling pairing consistent LSN snapshots with logical replication slots for custom zero-downtime cutovers without third-party middleware.
+- **`pg_dump` / `pg_restore` + Logical Replication** — 🐘 Native PostgreSQL tooling pairing consistent LSN snapshots with logical replication slots for custom zero-downtime cutovers without third-party middleware.
 
-**Frameworks for building custom systems**: Combine **Debezium** with **Apache Kafka (Kafka Connect)** or **Conduit** for distributed CDC pipelines, **Vitess** or **gh-ost** for zero-downtime MySQL scaling and schema evolution, **OLake** or **PeerDB** for high-throughput analytical sync, and **pgroll** or **Reshape** for reversible PostgreSQL schema migrations. For managed alternatives without infrastructure overhead, **AWS DMS**, **Google DMS**, or **Estuary Flow** provide turnkey CDC-only modes that keep targets live.
+🧩 **Frameworks for building custom systems**: Combine **Debezium** with **Apache Kafka (Kafka Connect)** or **Conduit** for distributed CDC pipelines, **Vitess** or **gh-ost** for zero-downtime MySQL scaling and schema evolution, **OLake** or **PeerDB** for high-throughput analytical sync, and **pgroll** or **Reshape** for reversible PostgreSQL schema migrations. For managed alternatives without infrastructure overhead, **AWS DMS**, **Google DMS**, or **Estuary Flow** provide turnkey CDC-only modes that keep targets live.
 
-## Architecture Selection Guide by Database & Use Case
+<a id="architecture-selection-guide-by-database--use-case"></a>
+## 🧭 Architecture Selection Guide by Database & Use Case
 
-| Target Workload | Recommended Open-Source Stack | Recommended Managed SaaS | Key Migration Mechanism |
+| 🎯 Target Workload | 🔓 Recommended Open-Source Stack | ☁️ Recommended Managed SaaS | ⚙️ Key Migration Mechanism |
 | :--- | :--- | :--- | :--- |
-| **PostgreSQL Cluster Upgrade / Cloud Move** | `pg_easy_replicate`, `pg_dump` + Logical Replication, `PeerDB` | AWS DMS, Google DMS, Azure DMS | Logical decoding (`pgoutput`) + LSN-aligned snapshot & switchover |
-| **PostgreSQL Zero-Downtime Schema Changes** | `pgroll`, `Reshape`, `pg-osc`, `Strong Migrations` | — (in-database DDL tooling) | Dual-version views, shadow tables, expand-and-contract rollouts |
-| **MySQL Live Migration & Sharding** | `Vitess` (VReplication), `Alibaba Canal`, `TiFlow` | AWS DMS, Google DMS, Azure DMS | Row-based binlog streaming (`GTID`) + automated cutover |
-| **MySQL Online Schema Alteration** | `gh-ost`, `pt-online-schema-change` (Percona Toolkit) | — (in-database DDL tooling) | Triggerless binlog shadow tables or trigger-based chunked copy |
-| **Database to Lakehouse / Warehouse CDC** | `OLake`, `Debezium` + `Kafka Connect`, `Apache SeaTunnel`, `Airbyte OSS` | Databricks Lakeflow Connect (Arcion), Fivetran, Estuary Flow | Initial bulk snapshot + continuous incremental CDC merges |
-| **Event-Driven / Microservice CDC Sync** | `Debezium`, `Sequin`, `Supabase ETL`, `Conduit` | Striim, Estuary Flow | Low-latency WAL/binlog streaming to Kafka, queues, or webhooks |
+| **🐘 PostgreSQL Cluster Upgrade / Cloud Move** | `pg_easy_replicate`, `pg_dump` + Logical Replication, `PeerDB` | AWS DMS, Google DMS, Azure DMS | Logical decoding (`pgoutput`) + LSN-aligned snapshot & switchover |
+| **🐘 PostgreSQL Zero-Downtime Schema Changes** | `pgroll`, `Reshape`, `pg-osc`, `Strong Migrations` | — (in-database DDL tooling) | Dual-version views, shadow tables, expand-and-contract rollouts |
+| **🐬 MySQL Live Migration & Sharding** | `Vitess` (VReplication), `Alibaba Canal`, `TiFlow` | AWS DMS, Google DMS, Azure DMS | Row-based binlog streaming (`GTID`) + automated cutover |
+| **🐬 MySQL Online Schema Alteration** | `gh-ost`, `pt-online-schema-change` (Percona Toolkit) | — (in-database DDL tooling) | Triggerless binlog shadow tables or trigger-based chunked copy |
+| **❄️ Database to Lakehouse / Warehouse CDC** | `OLake`, `Debezium` + `Kafka Connect`, `Apache SeaTunnel`, `Airbyte OSS` | Databricks Lakeflow Connect (Arcion), Fivetran, Estuary Flow | Initial bulk snapshot + continuous incremental CDC merges |
+| **⚡ Event-Driven / Microservice CDC Sync** | `Debezium`, `Sequin`, `Supabase ETL`, `Conduit` | Striim, Estuary Flow | Low-latency WAL/binlog streaming to Kafka, queues, or webhooks |
 
-## Frequently Asked Questions (FAQ)
+<a id="frequently-asked-questions-faq"></a>
+## ❓ Frequently Asked Questions (FAQ)
 
-### How does zero-downtime database migration work?
+### 🔄 How does zero-downtime database migration work?
 Zero-downtime migration runs in four phases: (1) taking a consistent **initial snapshot** anchored to a transaction log coordinate (PostgreSQL LSN or MySQL GTID/binlog position), (2) streaming ongoing `INSERT`/`UPDATE`/`DELETE` mutations via **Change Data Capture (CDC)** until replication lag approaches zero, (3) validating row checksums/parity between source and target, and (4) executing a brief read-only pause and connection-string/DNS **cutover** to the target database.
 
-### What is the difference between CDC data migration and online schema migration?
+### 🧱 What is the difference between CDC data migration and online schema migration?
 **CDC data migration** (e.g., AWS DMS, Debezium, Vitess, PeerDB) replicates rows continuously between two separate database instances or engines. **Online schema migration** (e.g., `pgroll`, `gh-ost`, `Reshape`, `pt-online-schema-change`) modifies table structures (`ALTER TABLE`, column renames, backfills) inside a live database without holding exclusive table locks that block application queries.
 
-### When should I choose open-source CDC tools vs. managed SaaS migration platforms?
+### 💡 When should I choose open-source CDC tools vs. managed SaaS migration platforms?
 Choose **managed SaaS** (AWS DMS, Google DMS, Azure DMS, Estuary Flow, Fivetran) when migrating into a single hyperscaler, working with heterogeneous legacy engines like Oracle/SQL Server, or minimizing operational overhead. Choose **open-source tools** (Debezium, OLake, PeerDB, pgroll, gh-ost) when you need vendor-neutral pipelines, predictable infrastructure-only costs at high data volumes, or custom stream transformations.
 
-## How to Contribute
+<a id="how-to-contribute"></a>
+## 🤝 How to Contribute
 
 
 
-1. Fork the repo.
+1. 🍴 Fork the repo.
 
-2. Add/edit entries in `README.md` (follow existing format).
+2. ✏️ Add/edit entries in `README.md` (follow existing format).
 
-3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
+3. 📝 Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
 
-4. Submit PR with a short explanation.
-
-
-
-Star the repo if you find it useful!
+4. 🚀 Submit PR with a short explanation.
 
 
 
-## Disclaimer
+⭐ Star the repo if you find it useful!
 
 
 
-- This is a **community-curated** list — not exhaustive and not an endorsement.
+<a id="disclaimer"></a>
+## ⚠️ Disclaimer
 
-- "Zero downtime" in practice requires careful planning: initial snapshots still consume source resources, CDC lag must be monitored, and cutover windows may still be needed for final synchronization and DNS/connection string changes.
 
-- Open-source CDC tools require database-level configuration (logical replication slots, binlog retention, WAL settings) and ongoing operational ownership; misconfigured replication slots can cause disk exhaustion on source databases.
 
-- Benchmark claims from project maintainers (e.g., OLake vs. Fivetran) are self-reported and may not reflect your specific workload, schema complexity, or network conditions.
+- 📋 This is a **community-curated** list — not exhaustive and not an endorsement.
+
+- ⏱️ "Zero downtime" in practice requires careful planning: initial snapshots still consume source resources, CDC lag must be monitored, and cutover windows may still be needed for final synchronization and DNS/connection string changes.
+
+- ⚙️ Open-source CDC tools require database-level configuration (logical replication slots, binlog retention, WAL settings) and ongoing operational ownership; misconfigured replication slots can cause disk exhaustion on source databases.
+
+- 📊 Benchmark claims from project maintainers (e.g., OLake vs. Fivetran) are self-reported and may not reflect your specific workload, schema complexity, or network conditions.
 
 
 
@@ -180,6 +183,6 @@ Star the repo if you find it useful!
 
 
 
-**Made for data engineers, platform teams, DBA teams, and developers building transparent, vendor-neutral database migration pipelines.**  
+**❤️ Made for data engineers, platform teams, DBA teams, and developers building transparent, vendor-neutral database migration pipelines.**  
 
-Let's make zero-downtime migration more open, observable, and self-hostable.
+✨ Let's make zero-downtime migration more open, observable, and self-hostable.
