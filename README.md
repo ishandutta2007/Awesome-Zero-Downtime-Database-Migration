@@ -30,13 +30,21 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## Table of Contents
 
-- [SaaS/Hosted Platforms](#saas-hosted-platforms)
+- [Sector Overview & Market Dynamics](#sector-overview--market-dynamics)
+
+- [SaaS/Hosted Platforms](#saashosted-platforms)
 
 - [Open-Source GitHub Projects](#open-source-github-projects)
 
 - [How to Contribute](#how-to-contribute)
 
 - [Disclaimer](#disclaimer)
+
+
+
+## Sector Overview & Market Dynamics
+
+The global data and database migration market (spanning live replication and change data capture) is estimated at **$10.6B–$19.0B in 2025** and projected to reach **$12.8B–$24.0B in 2026** (growing at ~12%–17% CAGR), driven by cloud modernization, real-time analytics, and AI readiness. Structurally, the sector is **moderately concentrated at the hyperscaler layer but fragmented across independent specialists**—cloud giants (AWS, Google Cloud, Microsoft) capture the bulk of native cloud-onboarding migrations, while multi-cloud and heterogeneous CDC workloads remain highly competitive among independent SaaS vendors and open-source ecosystems rather than winner-take-all.
 
 
 
