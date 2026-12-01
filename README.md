@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[MongoDB Atlas Live Migration Service](https://www.mongodb.com/docs/atlas/)**  
-
-  Built-in service for migrating self-managed MongoDB clusters to Atlas with minimal downtime; supports push and pull migrations for MongoDB 6.0.8+, tracks replication lag, and signals `readyForCutover` when source and destination are nearly synchronized .
-
-
-
-- **[AWS Database Migration Service (DMS)](https://aws.amazon.com/dms/)**  
-
-  Managed migration service supporting homogeneous and heterogeneous migrations across MySQL, MariaDB, PostgreSQL, and more; offers Full Load, Full Load + CDC, or CDC-only modes, with the CDC-only path keeping the target available throughout migration .
-
-
-
-- **[Google Database Migration Service](https://cloud.google.com/database-migration)**  
-
-  Managed service for migrating to Cloud SQL and AlloyDB with minimal downtime; handles initial snapshots and continuous replication, supporting both same-engine (homogeneous) and different-engine (heterogeneous) migrations .
-
-
-
-- **[Azure Database Migration Service](https://azure.microsoft.com/en-us/products/database-migration)**  
-
-  Azure-native migration service supporting online (minimal downtime) and offline modes; can migrate at scale from SQL Server, MySQL, and PostgreSQL sources to Azure data platforms with automated cutover workflows .
-
-
-
-- **[Striim](https://www.striim.com/)**  
-
-  Real-time data integration platform with CDC-based pipelines for database-to-database and database-to-warehouse migration; supports exactly-once processing for database targets and automated initial load followed by continuous replication .
-
-
-
-- **[Arcion](https://arcion.io/)**  
-
-  Real-time enterprise database replication platform with a distributed in-memory architecture; supports OLTP and OLAP sources/targets via YAML-driven CLI, workflow UI, or API, available as self-managed or Arcion Cloud .
-
-
-
-- **[Qlik Replicate](https://www.qlik.com/us/products/qlik-replicate)**  
-
-  High-performance CDC platform for heterogeneous database, warehouse, and big data replication; remotely scans transaction logs and delivers real-time updates with a graphical interface for configuring and monitoring tasks .
-
-
-
-- **[Fivetran](https://www.fivetran.com/)**  
-
-  Fully managed data pipeline platform focused on extracting from SaaS sources and databases into warehouses; less suited for database-to-database live migration than CDC specialists, but relevant for ongoing replication into analytics targets .
-
-
-
-- **[Airbyte](https://airbyte.com/)**  
-
-  Open-source data replication platform with 600+ connectors; positioned as a data integration and context layer for AI agents, moving data from sources into warehouses, lakes, and databases .
-
-
-
-- **[Estuary Flow](https://estuary.dev/)**  
-
-  Real-time data pipeline platform with CDC capture and materialization; provides native dashboards and an OpenMetrics API for monitoring freshness, throughput, backlog, and errors via Prometheus .
+| Platform | Overview & Capabilities | Starting Paid Price | Free Tier / Trial Limit |
+| :--- | :--- | :--- | :--- |
+| **[MongoDB Atlas Live Migration Service](https://www.mongodb.com/docs/atlas/)** | Built-in push/pull live migration for MongoDB 6.0.8+ clusters to Atlas; tracks replication lag and signals `readyForCutover` for minimal-downtime switchover. | **$0.011/hr** (Flex tier, **$8–$30/mo** cap, up to 5 GB) or **$0.08/hr** (~**$57/mo**) for M10 dedicated cluster ($0 migration tool fee) | **M0 Free Tier forever** (**512 MB** storage, shared RAM/vCPU); Flex/Dedicated cluster usage billed separately |
+| **[AWS Database Migration Service (DMS)](https://aws.amazon.com/dms/)** | Managed homogeneous & heterogeneous migration across MySQL, MariaDB, PostgreSQL, Oracle, and SQL Server; supports Full Load, Full Load + CDC, or CDC-only modes. | **$0.0186/hr** (~**$13.58/mo**) Single-AZ `dms.t3.micro` (US East) or **$0.0819/DCU-hr** DMS Serverless (+ **$0.115/GB-mo** extra SSD >50 GB) | **750 hrs/mo** Single-AZ `dms.t3.micro` + **50 GB** SSD for **12 months** (pre-July 2025 accounts) or **$100** promotional credits |
+| **[Google Database Migration Service](https://cloud.google.com/database-migration)** | Managed serverless migration to Cloud SQL and AlloyDB with initial snapshots and continuous replication for homogeneous & heterogeneous engines. | **$0** for homogeneous migrations; heterogeneous starts at **$0.40/GiB** backfill + **$2.00/GiB** CDC (0–2,500 GiB/mo) | **Unlimited free forever** for homogeneous MySQL/PostgreSQL migrations; first **500 GiB/mo** heterogeneous backfill free forever |
+| **[Azure Database Migration Service](https://azure.microsoft.com/en-us/products/database-migration)** | Azure-native migration service supporting online (minimal downtime) and offline migrations from SQL Server, MySQL, and PostgreSQL to Azure data platforms. | **$0.37/hr** (~**$270/mo**) for 4-vCore Premium tier (online/continuous CDC); Standard tier (offline) is **$0/hr** | Standard tier **free forever** (1-, 2-, 4-vCore offline); Premium 4-vCore tier **free for first 183 days** (6 months) |
+| **[Striim](https://www.striim.com/)** | Real-time data integration & CDC streaming platform for database-to-database/warehouse migration with exactly-once delivery and in-flight SQL transforms. | **$0.50–$0.68/vCPU-hr** (Striim Cloud PAYG) + data transfer/event fees | **Striim Developer free forever** up to **25M events/month** (sandbox, no SLA); **14-day free trial** on cloud marketplace |
+| **[Arcion (Databricks Lakeflow Connect)](https://arcion.io/)** | Distributed in-memory enterprise CDC replication engine (acquired by Databricks) supporting 20+ OLTP/OLAP sources with zero-impact log capture. | **$0.35/DBU** for Lakeflow Connect serverless ingest (**$0.15/DBU** classic Lakeflow Jobs compute on AWS/GCP) | **100 DBUs/workspace/day** free allowance on Lakeflow Connect + **14-day free trial** with **$400** credits (cloud VMs billed separately) |
+| **[Qlik Replicate](https://www.qlik.com/us/products/qlik-replicate)** | High-performance enterprise CDC platform for heterogeneous database, warehouse, and lake replication via remote transaction-log scanning and graphical UI. | **~$10,000/yr** starting entry package (AWS Marketplace / single-core source-to-target annual license) | **No free tier or self-serve trial** for client-managed Replicate; **14-day free trial** on Qlik Talend Cloud (sales-led PoC for Replicate) |
+| **[Fivetran](https://www.fivetran.com/)** | Fully managed ELT & database replication platform with automated schema drift handling for syncing operational databases into cloud warehouses. | **$500 per 1M MAR** (Monthly Active Rows) on Standard tier, with a **$5/mo minimum** per active connection | **Free Plan forever** up to **500,000 MAR/month** and **5,000** transformation runs/month; **14-day free trial** on paid tiers |
+| **[Airbyte](https://airbyte.com/)** | Cloud & hybrid data replication platform with 600+ connectors supporting CDC from databases into warehouses, lakes, and AI data pipelines. | **$20/mo** Standard Plan (includes 5 credits; extra **$5/credit**; Plus starts at **$189/mo** for 40 credits) | **14-day free trial** with **400 credits** (~100 GB syncs, no card required); **Airbyte Core OSS** is **free forever** (self-hosted) |
+| **[Estuary Flow](https://estuary.dev/)** | Sub-second real-time CDC & streaming ETL platform with native Prometheus/OpenMetrics monitoring for continuous database migration and materialization. | **$0.50/GB** of CDC data moved + **$100/mo per connector instance** (or **~$750/mo** per 1 TB block on AWS Marketplace) | **Free Tier forever** up to **10 GB/month** CDC data and **2 active connector instances** (plus **30-day** full Cloud trial on upgrade) |
 
 
 
