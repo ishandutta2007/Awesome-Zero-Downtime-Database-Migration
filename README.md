@@ -11,6 +11,7 @@
   <a href="https://github.com/ishandutta2007/Awesome-Zero-Downtime-Database-Migration/blob/main/LICENSE"><img src="https://img.shields.io/github/license/ishandutta2007/Awesome-Zero-Downtime-Database-Migration?style=flat-square&color=green" alt="License" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Zero-Downtime-Database-Migration/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Zero-Downtime-Database-Migration/commits/main"><img src="https://img.shields.io/github/last-commit/ishandutta2007/Awesome-Zero-Downtime-Database-Migration?style=flat-square&color=teal" alt="Last Commit" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
 **🚀 Curated Guide to SaaS Platforms & Open-Source GitHub Projects for Zero-Downtime Database Migration, Change Data Capture (CDC), and Online Schema Evolution**
