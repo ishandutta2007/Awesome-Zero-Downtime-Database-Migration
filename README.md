@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Zero-Downtime Database Migration: Live Data Replication, Change Data Capture (CDC), and Online Schema Migration" width="100%" />
+</p>
+
 # Awesome Zero-Downtime Database Migration: Live Replication, CDC & Online Schema Tools
 
 **Curated Guide to SaaS Platforms & Open-Source GitHub Projects for Zero-Downtime Database Migration, Change Data Capture (CDC), and Online Schema Evolution**
