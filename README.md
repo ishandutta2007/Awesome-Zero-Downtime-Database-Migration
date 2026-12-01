@@ -33,6 +33,8 @@ This curated repository tracks the leading **☁️ managed SaaS platforms** and
 - [❓ Frequently Asked Questions (FAQ)](#frequently-asked-questions-faq)
 - [🤝 How to Contribute](#how-to-contribute)
 - [⚠️ Disclaimer](#disclaimer)
+- [⭐ Star History](#star-history)
+- [💖 Support](#support)
 
 <a id="sector-overview--market-dynamics"></a>
 ## 🌐 Sector Overview & Market Dynamics
@@ -187,7 +189,22 @@ Choose **managed SaaS** (AWS DMS, Google DMS, Azure DMS, Estuary Flow, Fivetran)
 
 - 📊 Benchmark claims from project maintainers (e.g., OLake vs. Fivetran) are self-reported and may not reflect your specific workload, schema complexity, or network conditions.
 
+<a id="star-history"></a>
+## ⭐ Star History
 
+<!-- [![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Zero-Downtime-Database-Migration&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-Zero-Downtime-Database-Migration&type=date&legend=top-left) -->
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Zero-Downtime-Database-Migration&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Zero-Downtime-Database-Migration&type=date&legend=top-left)
+
+<a id="support"></a>
+## 💖 Support
+
+🙏 Thank you for exploring **Awesome Zero-Downtime Database Migration**! Keeping this ecosystem guide accurate, up to date, and open-source takes continuous research and curation.
+
+If you found this repository helpful, please consider supporting it:
+- ⭐ **Star** this repository so others can discover it
+- 🍴 **Fork** it to customize or submit improvements via pull request
+- 📢 **Share** it with your data engineering, DBA, and SRE teams
+- ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)** to support ongoing maintenance and new curated guides!
 
 ---
 
