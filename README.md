@@ -6,7 +6,7 @@
 
 <p align="left">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&lggo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Zero-Downtime-Database-Migration/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Zero-Downtime-Database-Migration?style=flat-square&color=gold" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Zero-Downtime-Database-Migration/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Zero-Downtime-Database-Migration?style=flat-square&color=gold" alt="GitHub_Stars" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Zero-Downtime-Database-Migration/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Zero-Downtime-Database-Migration?style=flat-square&color=blue" alt="GitHub Forks" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Zero-Downtime-Database-Migration/blob/main/LICENSE"><img src="https://img.shields.io/github/license/ishandutta2007/Awesome-Zero-Downtime-Database-Migration?style=flat-square&color=green" alt="License" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Zero-Downtime-Database-Migration/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" /></a>
@@ -62,69 +62,69 @@ This curated repository tracks the leading **☁️ managed SaaS platforms** and
 <a id="open-source-github-projects"></a>
 ## 🔓 Open-Source GitHub Projects
 
-*⭐ Sorted descending by GitHub stars (click any star badge to view the repository's stargazers).*
+*⭐ Sorted descending by GitHub_Stars (click any Stars_Badge to view the repository's stargazers).*
 
-- **[Apache Kafka](https://github.com/apache/kafka)** [![GitHub stars](https://img.shields.io/github/stars/apache/kafka?style=social&color=white)](https://github.com/apache/kafka/stargazers)  
+- **[Apache Kafka](https://github.com/apache/kafka)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/kafka?style=social&color=white)](https://github.com/apache/kafka/stargazers)  
   Distributed event streaming platform and **Kafka Connect** runtime that hosts Debezium and custom CDC connectors, providing fault-tolerant offset management and scalable change-stream pipelines.
 
-- **[Alibaba Canal](https://github.com/alibaba/canal)** [![GitHub stars](https://img.shields.io/github/stars/alibaba/canal?style=social&color=white)](https://github.com/alibaba/canal/stargazers)  
+- **[Alibaba Canal](https://github.com/alibaba/canal)** [![GitHub_Stars](https://img.shields.io/github/stars/alibaba/canal?style=social&color=white)](https://github.com/alibaba/canal/stargazers)  
   High-throughput MySQL binlog incremental subscription and CDC consumer that emulates a MySQL replica to stream real-time row changes to databases, caches, and message queues.
 
-- **[Airbyte OSS](https://github.com/airbytehq/airbyte)** [![GitHub stars](https://img.shields.io/github/stars/airbytehq/airbyte?style=social&color=white)](https://github.com/airbytehq/airbyte/stargazers)  
+- **[Airbyte OSS](https://github.com/airbytehq/airbyte)** [![GitHub_Stars](https://img.shields.io/github/stars/airbytehq/airbyte?style=social&color=white)](https://github.com/airbytehq/airbyte/stargazers)  
   Open-source data replication platform with 600+ connectors; self-hostable via Docker or Kubernetes for teams running CDC and ELT pipelines without SaaS lock-in.
 
-- **[Vitess](https://github.com/vitessio/vitess)** [![GitHub stars](https://img.shields.io/github/stars/vitessio/vitess?style=social&color=white)](https://github.com/vitessio/vitess/stargazers)  
+- **[Vitess](https://github.com/vitessio/vitess)** [![GitHub_Stars](https://img.shields.io/github/stars/vitessio/vitess?style=social&color=white)](https://github.com/vitessio/vitess/stargazers)  
   CNCF-graduated MySQL clustering system featuring **VReplication**, enabling zero-downtime live sharding, resharding, and online cross-database table migrations with automatic cutover verification.
 
-- **[gh-ost](https://github.com/github/gh-ost)** [![GitHub stars](https://img.shields.io/github/stars/github/gh-ost?style=social&color=white)](https://github.com/github/gh-ost/stargazers)  
+- **[gh-ost](https://github.com/github/gh-ost)** [![GitHub_Stars](https://img.shields.io/github/stars/github/gh-ost?style=social&color=white)](https://github.com/github/gh-ost/stargazers)  
   GitHub's triggerless online schema migration tool for MySQL; reads the binary log asynchronously to populate a shadow table with dynamic throttling, pause/resume, and minimal lock impact on cutover.
 
-- **[Debezium](https://github.com/debezium/debezium)** [![GitHub stars](https://img.shields.io/github/stars/debezium/debezium?style=social&color=white)](https://github.com/debezium/debezium/stargazers)  
+- **[Debezium](https://github.com/debezium/debezium)** [![GitHub_Stars](https://img.shields.io/github/stars/debezium/debezium?style=social&color=white)](https://github.com/debezium/debezium/stargazers)  
   The de facto open-source CDC platform (Apache 2.0) with connectors across PostgreSQL, MySQL, Oracle, SQL Server, and MongoDB; captures row-level log changes with durable offset tracking for outage recovery.
 
-- **[Apache SeaTunnel](https://github.com/apache/seatunnel)** [![GitHub stars](https://img.shields.io/github/stars/apache/seatunnel?style=social&color=white)](https://github.com/apache/seatunnel/stargazers)  
+- **[Apache SeaTunnel](https://github.com/apache/seatunnel)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/seatunnel?style=social&color=white)](https://github.com/apache/seatunnel/stargazers)  
   Distributed, high-performance data integration and CDC engine supporting parallel snapshot reads seamlessly transitioning into real-time incremental replication across relational DBs and lakehouses.
 
-- **[pgroll](https://github.com/xataio/pgroll)** [![GitHub stars](https://img.shields.io/github/stars/xataio/pgroll?style=social&color=white)](https://github.com/xataio/pgroll/stargazers)  
+- **[pgroll](https://github.com/xataio/pgroll)** [![GitHub_Stars](https://img.shields.io/github/stars/xataio/pgroll?style=social&color=white)](https://github.com/xataio/pgroll/stargazers)  
   Zero-downtime, reversible schema migration tool for PostgreSQL; creates dual-version views over physical tables so old and new application versions coexist during rollout with automatic backfilling and instant rollback.
 
-- **[pgloader](https://github.com/dimitri/pgloader)** [![GitHub stars](https://img.shields.io/github/stars/dimitri/pgloader?style=social&color=white)](https://github.com/dimitri/pgloader/stargazers)  
+- **[pgloader](https://github.com/dimitri/pgloader)** [![GitHub_Stars](https://img.shields.io/github/stars/dimitri/pgloader?style=social&color=white)](https://github.com/dimitri/pgloader/stargazers)  
   High-speed data loading and automated migration CLI that converts and streams schemas and data from MySQL, SQLite, Microsoft SQL Server, and CSV directly into PostgreSQL.
 
-- **[Apache NiFi](https://github.com/apache/nifi)** [![GitHub stars](https://img.shields.io/github/stars/apache/nifi?style=social&color=white)](https://github.com/apache/nifi/stargazers)  
+- **[Apache NiFi](https://github.com/apache/nifi)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/nifi?style=social&color=white)](https://github.com/apache/nifi/stargazers)  
   Flow-based data integration platform with built-in CaptureChangeMySQL/CDC processors, backpressure controls, and visual routing for hybrid database migration workflows.
 
-- **[Strong Migrations](https://github.com/ankane/strong_migrations)** [![GitHub stars](https://img.shields.io/github/stars/ankane/strong_migrations?style=social&color=white)](https://github.com/ankane/strong_migrations/stargazers)  
+- **[Strong Migrations](https://github.com/ankane/strong_migrations)** [![GitHub_Stars](https://img.shields.io/github/stars/ankane/strong_migrations?style=social&color=white)](https://github.com/ankane/strong_migrations/stargazers)  
   Static and runtime safety guardrails that catch unsafe, table-locking database migrations in development and enforce zero-downtime patterns (e.g., concurrent indexes, safe column drops) before production rollout.
 
-- **[PeerDB](https://github.com/PeerDB-io/peerdb)** [![GitHub stars](https://img.shields.io/github/stars/PeerDB-io/peerdb?style=social&color=white)](https://github.com/PeerDB-io/peerdb/stargazers)  
+- **[PeerDB](https://github.com/PeerDB-io/peerdb)** [![GitHub_Stars](https://img.shields.io/github/stars/PeerDB-io/peerdb?style=social&color=white)](https://github.com/PeerDB-io/peerdb/stargazers)  
   PostgreSQL-focused CDC and replication engine; reads WAL changes via logical replication for parallel initial loads and continuous sync to Snowflake, BigQuery, ClickHouse, and object storage.
 
-- **[OLake](https://github.com/datazip-inc/olake-go)** [![GitHub stars](https://img.shields.io/github/stars/datazip-inc/olake-go?style=social&color=white)](https://github.com/datazip-inc/olake-go/stargazers)  
+- **[OLake](https://github.com/datazip-inc/olake-go)** [![GitHub_Stars](https://img.shields.io/github/stars/datazip-inc/olake-go?style=social&color=white)](https://github.com/datazip-inc/olake-go/stargazers)  
   High-performance Go ingestion engine for replicating databases (PostgreSQL, MySQL, MongoDB, Oracle, MSSQL, DB2), Kafka, and S3 into Apache Iceberg or Parquet with full load + CDC and automatic schema discovery.
 
-- **[Supabase ETL](https://github.com/supabase/etl)** [![GitHub stars](https://img.shields.io/github/stars/supabase/etl?style=social&color=white)](https://github.com/supabase/etl/stargazers)  
+- **[Supabase ETL](https://github.com/supabase/etl)** [![GitHub_Stars](https://img.shields.io/github/stars/supabase/etl?style=social&color=white)](https://github.com/supabase/etl/stargazers)  
   High-performance PostgreSQL CDC replication engine written in Rust using logical replication; embeddable as a Rust library or runnable as a standalone binary for low-overhead streaming.
 
-- **[Sequin](https://github.com/sequinstream/sequin)** [![GitHub stars](https://img.shields.io/github/stars/sequinstream/sequin?style=social&color=white)](https://github.com/sequinstream/sequin/stargazers)  
+- **[Sequin](https://github.com/sequinstream/sequin)** [![GitHub_Stars](https://img.shields.io/github/stars/sequinstream/sequin?style=social&color=white)](https://github.com/sequinstream/sequin/stargazers)  
   Postgres change data capture platform that reliably streams row changes and backfills to Kafka, SQS, Redis, Elasticsearch, and HTTP webhooks with exact-once semantics and replay support.
 
-- **[Reshape](https://github.com/fabianlindfors/reshape)** [![GitHub stars](https://img.shields.io/github/stars/fabianlindfors/reshape?style=social&color=white)](https://github.com/fabianlindfors/reshape/stargazers)  
+- **[Reshape](https://github.com/fabianlindfors/reshape)** [![GitHub_Stars](https://img.shields.io/github/stars/fabianlindfors/reshape?style=social&color=white)](https://github.com/fabianlindfors/reshape/stargazers)  
   Developer-friendly zero-downtime schema migration tool for PostgreSQL; automates expand-and-contract rollouts using views and triggers so multiple app versions run concurrently without locks.
 
-- **[Percona Toolkit (`pt-online-schema-change`)](https://github.com/percona/percona-toolkit)** [![GitHub stars](https://img.shields.io/github/stars/percona/percona-toolkit?style=social&color=white)](https://github.com/percona/percona-toolkit/stargazers)  
+- **[Percona Toolkit (`pt-online-schema-change`)](https://github.com/percona/percona-toolkit)** [![GitHub_Stars](https://img.shields.io/github/stars/percona/percona-toolkit?style=social&color=white)](https://github.com/percona/percona-toolkit/stargazers)  
   Battle-tested MySQL DBA utility suite including `pt-online-schema-change`, which alters large tables without blocking reads or writes using shadow tables, triggers, and chunked copies.
 
-- **[pg_easy_replicate](https://github.com/shayonj/pg_easy_replicate)** [![GitHub stars](https://img.shields.io/github/stars/shayonj/pg_easy_replicate?style=social&color=white)](https://github.com/shayonj/pg_easy_replicate/stargazers)  
+- **[pg_easy_replicate](https://github.com/shayonj/pg_easy_replicate)** [![GitHub_Stars](https://img.shields.io/github/stars/shayonj/pg_easy_replicate?style=social&color=white)](https://github.com/shayonj/pg_easy_replicate/stargazers)  
   Ruby CLI automating PostgreSQL logical replication setup, continuous sync monitoring, and minimal-downtime switchover between source and target database clusters.
 
-- **[pg-osc](https://github.com/shayonj/pg-osc)** [![GitHub stars](https://img.shields.io/github/stars/shayonj/pg-osc?style=social&color=white)](https://github.com/shayonj/pg-osc/stargazers)  
+- **[pg-osc](https://github.com/shayonj/pg-osc)** [![GitHub_Stars](https://img.shields.io/github/stars/shayonj/pg-osc?style=social&color=white)](https://github.com/shayonj/pg-osc/stargazers)  
   CLI tool for zero-downtime online schema changes and table backfills in PostgreSQL using shadow tables, audit triggers, and atomic table swaps to avoid long-held `ACCESS EXCLUSIVE` locks.
 
-- **[Conduit](https://github.com/ConduitIO/conduit)** [![GitHub stars](https://img.shields.io/github/stars/ConduitIO/conduit?style=social&color=white)](https://github.com/ConduitIO/conduit/stargazers)  
+- **[Conduit](https://github.com/ConduitIO/conduit)** [![GitHub_Stars](https://img.shields.io/github/stars/ConduitIO/conduit?style=social&color=white)](https://github.com/ConduitIO/conduit/stargazers)  
   Lightweight, zero-JVM Go streaming data integration and CDC platform designed as a modern, single-binary alternative to Kafka Connect for real-time database syncs.
 
-- **[TiFlow (DM & TiCDC)](https://github.com/pingcap/tiflow)** [![GitHub stars](https://img.shields.io/github/stars/pingcap/tiflow?style=social&color=white)](https://github.com/pingcap/tiflow/stargazers)  
+- **[TiFlow (DM & TiCDC)](https://github.com/pingcap/tiflow)** [![GitHub_Stars](https://img.shields.io/github/stars/pingcap/tiflow?style=social&color=white)](https://github.com/pingcap/tiflow/stargazers)  
   Distributed data migration (DM) and change data capture (TiCDC) platform for replicating MySQL/MariaDB shards and TiDB clusters with low-latency binlog streaming.
 
 ### 🛠️ Native Tooling & Custom Architecture Blueprints
